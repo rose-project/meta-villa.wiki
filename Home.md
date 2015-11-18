@@ -1,0 +1,1 @@
+[Build VillaOS for the Raspberry Pi 2](https://github.com/rose-project/meta-villa)
