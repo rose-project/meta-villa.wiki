@@ -1,9 +1,9 @@
 ### 1. Set up build system
 
 Install required packages
-(on Ubuntu 15.04):
+(on Ubuntu 15.04 or 15.10):
 
-    git-core diffstat unzip texinfo gcc-multilib build-essential chrpath socat libsdl1.2-dev
+    git-core diffstat unzip texinfo gcc-multilib build-essential chrpath socat libsdl1.2-dev gawk
 
 Get Openembedded Core
 
