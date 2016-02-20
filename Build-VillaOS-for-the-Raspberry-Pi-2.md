@@ -46,12 +46,15 @@ Add the following line at the end of the local config: conf/local.conf
 `BUILD_LDFLAGS_prepend_pn-qemu-native = "-Wl,-rpath-link,/lib/x86_64-linux-gnu "`
 
 Build
-
-    bitbake villa-image
+`bitbake villa-image`
 
 ### 3. Write image to SD card
 
-Now copy image to sd card using dd.
+Find the device name of the sdcard. 
+`sudo fdisk -l`
+
+Now copy the image (as root):
+`zcat tmp-glibc/deploy/images/raspberrypi2/villa-image-raspberrypi2.wic.gz > /dev/sdX`
 
 ### 4. Test
 
