@@ -22,7 +22,7 @@ Get the BSP layer
 
     git clone https://github.com/rose-project/meta-raspberrypi-bsp.git
 
-Get meta-rose (TODO)
+Get meta-rose
 
     git clone https://github.com/rose-project/meta-rose.git
 
@@ -40,19 +40,16 @@ Set up environment
 
     . ./oe-init-build-env
 
+Only for Ubuntu 15.10 and later:
+Add the following line at the end of the local config: conf/local.conf
+
+`BUILD_LDFLAGS_prepend_pn-qemu-native = "-Wl,-rpath-link,/lib/x86_64-linux-gnu "`
+
 Build
 
     bitbake villa-image
 
-### 3. Create SD card image
-
-Get some tools ...
-
-    bitbake parted-native dosfstools-native mtools-native e2fsprogs-native
-
-Create the image e.g. for villa image
-
-    wic create raspberrypi-sdimg -e villa-image
+### 3. Write image to SD card
 
 Now copy image to sd card using dd.
 
