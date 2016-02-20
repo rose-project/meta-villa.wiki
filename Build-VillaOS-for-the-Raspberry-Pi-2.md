@@ -7,16 +7,16 @@ Install required packages
 
 Get Openembedded Core
 
-    git clone -b fido git://git.openembedded.org/openembedded-core villa-os
+    git clone -b jethro git://git.openembedded.org/openembedded-core villa-os
     cd villa-os
 
 Get Bitbake
 
-    git clone -b 1.26 git://git.openembedded.org/bitbake bitbake
+    git clone -b 1.28 git://git.openembedded.org/bitbake bitbake
 
 meta-qt5
 
-    git clone -b fido https://github.com/meta-qt5/meta-qt5.git
+    git clone -b jethro https://github.com/meta-qt5/meta-qt5.git
 
 Get the BSP layer
 
